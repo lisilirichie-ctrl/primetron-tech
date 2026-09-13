@@ -66,19 +66,24 @@ const services = [
     desc: "Custom platforms and web apps built for performance and scale.",
   },
   {
+    icon: (<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 3h18v18H3z" /><path d="M3 7h18M8 3v4M16 3v4M7 11h3v3H7zM14 11h3v3h-3zM7 16h3v3H7zM14 16h3v3h-3z" /></svg>),
+    title: "E-commerce Development",
+    desc: "Online stores built for smooth shopping, product management, and growth.",
+  },
+  {
     icon: (<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z" /><path d="M2 17l10 5 10-5" /><path d="M2 12l10 5 10-5" /></svg>),
     title: "UI/UX Design",
     desc: "Clean, intuitive interfaces that feel good to use.",
   },
   {
     icon: (<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="3" /><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" /></svg>),
-    title: "AI & Automation",
-    desc: "Smart automations and AI integrations that save time and money.",
+    title: "AI Solutions & Automation",
+    desc: "AI-powered features and smart automations that streamline business workflows.",
   },
   {
-    icon: (<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" /></svg>),
-    title: "Digital Solutions",
-    desc: "End-to-end digital products tailored to your business needs.",
+    icon: (<svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#ffffff" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><circle cx="5" cy="12" r="3" /><circle cx="19" cy="5" r="3" /><circle cx="19" cy="19" r="3" /><path d="M8 12h6M16.5 7.5l-5 3M11.5 13.5l5 3" /></svg>),
+    title: "API & System Integration",
+    desc: "Connect your platforms, services, databases, and business systems into one workflow.",
   },
 ];
 
